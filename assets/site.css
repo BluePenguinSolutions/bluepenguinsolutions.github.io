@@ -1,5 +1,5 @@
 /* Blue Penguin Solutions: one sheet of die-cut stickers on a cobalt backing (tools/site/README.md).
-   Three inks plus white: cobalt, beak yellow, coral. Self-hosted Bricolage Grotesque (OFL). */
+   Two inks plus white: cobalt and beak yellow. Self-hosted Bricolage Grotesque (OFL). */
 @font-face {
   font-family: "Bricolage Grotesque";
   font-style: normal;
@@ -22,7 +22,6 @@
   --cobalt-deep: #18329a;
   --cut: #6f87e6;
   --yellow: #ffd12e;
-  --coral: #ff6f59;
   --vinyl: #ffffff;
   --navy: #0c1638;
   --navy-soft: #3a4566;
@@ -199,25 +198,6 @@ button:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; bo
 .app:hover .sticker--app,
 .app:focus-within .sticker--app { box-shadow: var(--lift-hi); }
 
-.live {
-  position: absolute;
-  top: 6px;
-  left: 6px;
-  z-index: 1;
-  display: grid;
-  place-items: center;
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  background: var(--coral);
-  color: var(--navy);
-  border: 4px solid var(--vinyl);
-  box-shadow: var(--lift);
-  font-weight: 800;
-  font-size: 0.85rem;
-  transform: rotate(-10deg);
-}
-
 .app-head { display: flex; gap: calc(var(--u) * 2); align-items: center; }
 .app-icon {
   width: 88px;
@@ -302,16 +282,6 @@ button:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; bo
 .game:nth-child(2) .mascot { height: 180px; transform: rotate(5deg); }
 .game:nth-child(3) .mascot { height: 160px; transform: rotate(-3deg); }
 .game:hover .mascot { transform: rotate(0deg) translateY(-6px); }
-
-.mascot-wrap .live {
-  top: 0;
-  right: -34px;
-  left: auto;
-  width: 58px;
-  height: 58px;
-  font-size: 0.85rem;
-  transform: rotate(12deg);
-}
 
 .game-label {
   margin: calc(var(--u) * 2.5) 0 0;
