@@ -3,57 +3,103 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Blue Penguin Solutions · Spiele für Kinder</title>
-  <link rel="icon" href="assets/kaeferpaare-icon.png">
-  <style>
-    @font-face { font-family: Fredoka; src: url(assets/Fredoka_500Medium.ttf); font-weight: 500; }
-    @font-face { font-family: Fredoka; src: url(assets/Fredoka_700Bold.ttf); font-weight: 700; }
-    body { font-family: Fredoka, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-weight: 500; max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; color: #4A2E1A; background: #FFF4DE; line-height: 1.55; }
-    a { color: #B23326; }
-    h1, h2, h3 { font-weight: 700; line-height: 1.2; }
-    h1 { font-size: 1.7rem; } h2 { font-size: 1.25rem; margin-top: 1.6em; } h3 { font-size: 1.05rem; margin-top: 1.3em; }
-    nav.lang { display: flex; flex-wrap: wrap; gap: 6px 14px; }
-    nav.lang a { white-space: nowrap; }
-    section { margin-top: 36px; }
-    .card { display: flex; gap: 18px; align-items: center; background: #FFF8EC; border: 3px solid #4A2E1A; border-radius: 24px; padding: 18px; margin-top: 18px; }
-    .card img { width: 96px; height: 96px; border-radius: 22px; border: 3px solid #4A2E1A; }
-    .soon { display: inline-block; margin-top: 8px; padding: 4px 12px; border-radius: 999px; background: #FFD45C; border: 2px solid #4A2E1A; font-size: .9rem; }
-    footer { margin-top: 48px; font-size: .9rem; }
-    footer a { margin-right: 14px; }
-    .mascot { width: 120px; float: right; margin: 0 0 8px 12px; }
-  </style>
+  <title>Blue Penguin Solutions · Apps für Familien</title>
+  <meta name="description" content="Blue Penguin Solutions macht kleine, liebevoll gebaute Apps für Familien und den Alltag: Mona Kinder Fieber Tagebuch und ruhige Spiele für Kinder.">
+  <meta name="theme-color" content="#1f3fbf">
+  <link rel="alternate" hreflang="de" href="https://blue-penguin.tomscheduikat.com/">
+  <link rel="alternate" hreflang="en" href="https://blue-penguin.tomscheduikat.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://blue-penguin.tomscheduikat.com/">
+  <link rel="icon" href="assets/blue-penguin.webp">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-  <h1>Blue Penguin Solutions</h1>
-  <p>Ruhige, liebevoll gestaltete Spiele für Kinder: ohne Werbung, ohne Zeitdruck, ohne Tracking.<br>
-  <span lang="en">Calm, lovingly made games for children: no ads, no timers, no tracking.</span></p>
-  <div class="card">
-    <img src="assets/kaeferpaare-icon.png" alt="">
-    <div>
-      <h2 style="margin:0">Käferpaare <span lang="en" style="font-weight:500">· Ladybug Pairs</span></h2>
-      <p style="margin:6px 0 0">Paare finden mit Pünktchen dem Marienkäfer: ruhig, ohne Werbung, ab 3 Jahren.<br><span lang="en">Find pairs with Dotty the ladybug: calm, no ads, made for kids aged 3 to 5.</span></p>
-      <span class="soon">Bald im App Store und bei Google Play · Coming soon</span>
-      <p style="margin:10px 0 0"><a href="ladybird-pairs/support/">Hilfe · Support</a> &nbsp; <a href="ladybird-pairs/privacy/">Datenschutz · Privacy</a></p>
+  <div class="sheet">
+  <header class="hero">
+    <div class="brand">
+      <img class="penguin" src="assets/blue-penguin.webp" alt="Ein kleiner blauer Pinguin" width="206" height="283">
+      <div class="name-slot slot"><h1 class="name-label">Blue Penguin <span>Solutions</span></h1></div>
+      <p class="lede">Kleine, liebevoll gebaute Apps für Familien und den Alltag.</p>
     </div>
-  </div>
-  <div class="card">
-    <img src="assets/uhrenwerkstatt-icon.png" alt="">
-    <div>
-      <h2 style="margin:0">Uhrenwerkstatt <span lang="en" style="font-weight:500">· Clock Workshop</span></h2>
-      <p style="margin:6px 0 0">Die Uhr lernen mit Kuki dem Kuckuck: kaputte Uhren reparieren, ohne Werbung, ab 6 Jahren.<br><span lang="en">Learn to tell time with Kuki the cuckoo: repair broken clocks, no ads, made for kids aged 6 to 8.</span></p>
-      <span class="soon">Bald im App Store und bei Google Play · Coming soon</span>
-      <p style="margin:10px 0 0"><a href="clock-workshop/support/">Hilfe · Support</a> &nbsp; <a href="clock-workshop/privacy/">Datenschutz · Privacy</a></p>
+    <article class="app" aria-labelledby="app-mona">
+      <div class="app-sheet slot">
+        <div class="sticker sticker--app">
+          <span class="live">da!</span>
+          <div class="app-head">
+            <img class="app-icon" src="assets/mona-icon.webp" alt="" width="88" height="88">
+            <h2 id="app-mona">Mona Kinder Fieber Tagebuch</h2>
+          </div>
+          <p class="desc">Das Fiebertagebuch für Eltern: Fieber, Medikamente und Symptome deines Kindes in Sekunden notieren, auch nachts und offline.</p>
+        </div>
+        <span class="peel-print" aria-hidden="true">laden<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M8 2v11M3.5 8.5 8 13l4.5-4.5"/></svg></span>
+        <span class="app-curl" aria-hidden="true"></span>
+      </div>
+      <ul class="stores" aria-label="Mona Kinder Fieber Tagebuch laden">
+        <li><a href="https://apps.apple.com/de/app/mona-kinder-fieber-tagebuch/id6756574546"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-.9-2.4-3.9ZM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4Z"/></svg>App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.monasymptomdiary.www&hl=de"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.2 2.4c-.2.2-.3.6-.3 1v17.2c0 .4.1.8.3 1l9.6-9.6-9.6-9.6Zm10.6 10.6-2.4 2.4-8 8c.3.1.7 0 1.1-.2l11.2-6.4-1.9-3.8Zm0-2-1.9-3.8L5.5 1c-.4-.2-.8-.3-1.1-.2l8 8 2.4 2.2Zm1 .5 2.9 1.6c.9.5.9 1.4 0 1.9l-2.9 1.6-2.1-2.6 2.1-2.5Z"/></svg>Google Play</a></li>
+        <li><a class="web" href="https://www.mona-symptom-diary.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.6 3.6 5.6 3.6 9S14.5 18.4 12 21c-2.5-2.6-3.6-5.6-3.6-9S9.5 5.6 12 3Z"/></svg>Website</a></li>
+      </ul>
+    </article>
+  </header>
+  <main>
+  <section class="games-section" aria-labelledby="games-h">
+    <div class="section-head">
+      <h2 id="games-h">Spiele für Kinder</h2>
+      <p>Ruhig, ohne Werbung, ohne Zeitdruck, ohne Tracking. Im App Store erhältlich, bei Google Play bald.</p>
     </div>
-  </div>
-  <div class="card">
-    <img src="assets/spielekiste-icon.png" alt="">
-    <div>
-      <h2 style="margin:0">Spielekiste <span lang="en" style="font-weight:500">· Game Chest</span></h2>
-      <p style="margin:6px 0 0">Klassische Brettspiele mit Oskar der Eule: gegen Tiere oder zu zweit, ohne Werbung, ab 6 Jahren.<br><span lang="en">Classic board games with Oskar the owl: against animals or together, no ads, made for kids aged 6 to 8.</span></p>
-      <span class="soon">Bald im App Store und bei Google Play · Coming soon</span>
-      <p style="margin:10px 0 0"><a href="spielekiste/support/">Hilfe · Support</a> &nbsp; <a href="spielekiste/privacy/">Datenschutz · Privacy</a></p>
+    <ul class="games">
+      <li class="game">
+        <div class="mascot-wrap">
+          <img class="mascot" src="assets/puenktchen.webp" alt="" width="180" height="180">
+          <span class="live">da!</span>
+        </div>
+        <h3 class="game-label"><span class="game-name">Käferpaare</span></h3>
+        <p class="game-desc">Paare finden mit Pünktchen dem Marienkäfer: ruhig, ohne Werbung, ab 3 Jahren.</p>
+        <p class="game-stores"><a href="https://apps.apple.com/de/app/k%C3%A4ferpaare-memo-f%C3%BCr-kinder/id6826433920"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-.9-2.4-3.9ZM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4Z"/></svg>App Store</a><span>Google Play: bald</span></p>
+        <p class="game-links"><a href="ladybird-pairs/support/#de">Hilfe</a><a href="ladybird-pairs/privacy/#de">Datenschutz</a></p>
+      </li>
+      <li class="game">
+        <div class="mascot-wrap">
+          <img class="mascot" src="assets/kuki.webp" alt="" width="180" height="180">
+          <span class="live">da!</span>
+        </div>
+        <h3 class="game-label"><span class="game-name">Uhrenwerkstatt</span></h3>
+        <p class="game-desc">Die Uhr lernen mit Kuki dem Kuckuck: kaputte Uhren reparieren, ohne Werbung, ab 6 Jahren.</p>
+        <p class="game-stores"><a href="https://apps.apple.com/de/app/uhrenwerkstatt-uhr-lernen/id6828737649"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-.9-2.4-3.9ZM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4Z"/></svg>App Store</a><span>Google Play: bald</span></p>
+        <p class="game-links"><a href="clock-workshop/support/#de">Hilfe</a><a href="clock-workshop/privacy/#de">Datenschutz</a></p>
+      </li>
+      <li class="game">
+        <div class="mascot-wrap">
+          <img class="mascot" src="assets/oskar.webp" alt="" width="180" height="180">
+          <span class="live">da!</span>
+        </div>
+        <h3 class="game-label"><span class="game-name">Spielekiste</span></h3>
+        <p class="game-desc">Klassische Brettspiele mit Oskar der Eule: gegen Tiere oder zu zweit, ohne Werbung, ab 6 Jahren.</p>
+        <p class="game-stores"><a href="https://apps.apple.com/de/app/spielekiste-brettspiele/id6832591693"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-.9-2.4-3.9ZM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4Z"/></svg>App Store</a><span>Google Play: bald</span></p>
+        <p class="game-links"><a href="spielekiste/support/#de">Hilfe</a><a href="spielekiste/privacy/#de">Datenschutz</a></p>
+      </li>
+    </ul>
+  </section>
+  <section class="about" aria-labelledby="about-h">
+    <div class="about-sheet slot">
+      <div class="sticker">
+        <h2 id="about-h">Wer dahintersteckt</h2>
+        <p>Blue Penguin Solutions ist das Einzelunternehmen von Tom Scheduikat, Vater von drei Kindern. Hier entstehen Apps, die Familien im Alltag helfen: ein Fiebertagebuch für kranke Tage und Spiele, die Kinder in Ruhe spielen können.</p>
+      </div>
     </div>
+    <div class="contact-sheet slot">
+      <div class="sticker">
+        <h2>Kontakt</h2>
+        <address>Blue Penguin Solutions<br>Inhaber: Tom Scheduikat<br>Am Fischmarkt 13A<br>18439 Stralsund<br><a href="mailto:info@tomscheduikat.com">info@tomscheduikat.com</a></address>
+      </div>
+    </div>
+  </section>
+  </main>
+  <footer class="foot">
+    <nav aria-label="Rechtliches"><a href="index.html">Blue Penguin Solutions</a><a href="impressum/">Impressum &amp; Datenschutz</a></nav>
+    <nav class="site-lang" aria-label="Sprache"><a href="index.html" aria-current="page" lang="de" hreflang="de">Deutsch</a><a href="en/index.html" lang="en" hreflang="en">English</a></nav>
+    <span>Keine Cookies, kein Tracking.</span>
+  </footer>
   </div>
-  <footer><a href="index.html">Blue Penguin Solutions</a><a href="impressum/">Impressum</a></footer>
 </body>
 </html>
