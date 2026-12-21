@@ -314,7 +314,6 @@ button:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; bo
 }
 .game-stores a:hover { background: var(--yellow); color: var(--navy); box-shadow: none; }
 .game-stores svg { width: 18px; height: 18px; flex: none; }
-.game-stores span { color: #c9d3ff; font-size: 0.9rem; font-weight: 600; }
 .game-links { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: calc(var(--u) * 1.5) 0 0; font-weight: 700; }
 .game-links a { color: var(--yellow); }
 
